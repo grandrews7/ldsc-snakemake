@@ -1,4 +1,4 @@
 results/
 work/
 .snakemake/
-env/test.sif
+.ipynb_checkpoints
