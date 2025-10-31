@@ -1,0 +1,13 @@
+executor: slurm
+use-singularity: True
+singularity-prefix: '/zata/zippy/andrewsg/tools/ldsc-snakemake/env'
+singularity-args: '-B /zata:/zata -B /data:/data -B /tmp/:/tmp'
+jobs: 256
+latency-wait: 10
+restart-times: 0
+default-resources:
+    mem_mb: 32000
+    slurm_partition: '4hours'
+    runtime: 240
+    cpus_per_task: 24
+    

@@ -1,0 +1,4 @@
+results/
+work/
+.snakemake/
+env/test.sif

@@ -1,0 +1,44 @@
+/ldsc/ldscore/parse.py:120: UserWarning: Boolean Series key will be reindexed to match DataFrame index.
+  df_annot = df_annot[(.95 > df_frq.FRQ) & (df_frq.FRQ > 0.05)]
+/ldsc/ldscore/parse.py:120: UserWarning: Boolean Series key will be reindexed to match DataFrame index.
+  df_annot = df_annot[(.95 > df_frq.FRQ) & (df_frq.FRQ > 0.05)]
+/ldsc/ldscore/parse.py:120: UserWarning: Boolean Series key will be reindexed to match DataFrame index.
+  df_annot = df_annot[(.95 > df_frq.FRQ) & (df_frq.FRQ > 0.05)]
+/ldsc/ldscore/parse.py:120: UserWarning: Boolean Series key will be reindexed to match DataFrame index.
+  df_annot = df_annot[(.95 > df_frq.FRQ) & (df_frq.FRQ > 0.05)]
+/ldsc/ldscore/parse.py:120: UserWarning: Boolean Series key will be reindexed to match DataFrame index.
+  df_annot = df_annot[(.95 > df_frq.FRQ) & (df_frq.FRQ > 0.05)]
+/ldsc/ldscore/parse.py:120: UserWarning: Boolean Series key will be reindexed to match DataFrame index.
+  df_annot = df_annot[(.95 > df_frq.FRQ) & (df_frq.FRQ > 0.05)]
+/ldsc/ldscore/parse.py:120: UserWarning: Boolean Series key will be reindexed to match DataFrame index.
+  df_annot = df_annot[(.95 > df_frq.FRQ) & (df_frq.FRQ > 0.05)]
+/ldsc/ldscore/parse.py:120: UserWarning: Boolean Series key will be reindexed to match DataFrame index.
+  df_annot = df_annot[(.95 > df_frq.FRQ) & (df_frq.FRQ > 0.05)]
+/ldsc/ldscore/parse.py:120: UserWarning: Boolean Series key will be reindexed to match DataFrame index.
+  df_annot = df_annot[(.95 > df_frq.FRQ) & (df_frq.FRQ > 0.05)]
+/ldsc/ldscore/parse.py:120: UserWarning: Boolean Series key will be reindexed to match DataFrame index.
+  df_annot = df_annot[(.95 > df_frq.FRQ) & (df_frq.FRQ > 0.05)]
+/ldsc/ldscore/parse.py:120: UserWarning: Boolean Series key will be reindexed to match DataFrame index.
+  df_annot = df_annot[(.95 > df_frq.FRQ) & (df_frq.FRQ > 0.05)]
+/ldsc/ldscore/parse.py:120: UserWarning: Boolean Series key will be reindexed to match DataFrame index.
+  df_annot = df_annot[(.95 > df_frq.FRQ) & (df_frq.FRQ > 0.05)]
+/ldsc/ldscore/parse.py:120: UserWarning: Boolean Series key will be reindexed to match DataFrame index.
+  df_annot = df_annot[(.95 > df_frq.FRQ) & (df_frq.FRQ > 0.05)]
+/ldsc/ldscore/parse.py:120: UserWarning: Boolean Series key will be reindexed to match DataFrame index.
+  df_annot = df_annot[(.95 > df_frq.FRQ) & (df_frq.FRQ > 0.05)]
+/ldsc/ldscore/parse.py:120: UserWarning: Boolean Series key will be reindexed to match DataFrame index.
+  df_annot = df_annot[(.95 > df_frq.FRQ) & (df_frq.FRQ > 0.05)]
+/ldsc/ldscore/parse.py:120: UserWarning: Boolean Series key will be reindexed to match DataFrame index.
+  df_annot = df_annot[(.95 > df_frq.FRQ) & (df_frq.FRQ > 0.05)]
+/ldsc/ldscore/parse.py:120: UserWarning: Boolean Series key will be reindexed to match DataFrame index.
+  df_annot = df_annot[(.95 > df_frq.FRQ) & (df_frq.FRQ > 0.05)]
+/ldsc/ldscore/parse.py:120: UserWarning: Boolean Series key will be reindexed to match DataFrame index.
+  df_annot = df_annot[(.95 > df_frq.FRQ) & (df_frq.FRQ > 0.05)]
+/ldsc/ldscore/parse.py:120: UserWarning: Boolean Series key will be reindexed to match DataFrame index.
+  df_annot = df_annot[(.95 > df_frq.FRQ) & (df_frq.FRQ > 0.05)]
+/ldsc/ldscore/parse.py:120: UserWarning: Boolean Series key will be reindexed to match DataFrame index.
+  df_annot = df_annot[(.95 > df_frq.FRQ) & (df_frq.FRQ > 0.05)]
+/ldsc/ldscore/parse.py:120: UserWarning: Boolean Series key will be reindexed to match DataFrame index.
+  df_annot = df_annot[(.95 > df_frq.FRQ) & (df_frq.FRQ > 0.05)]
+/ldsc/ldscore/parse.py:120: UserWarning: Boolean Series key will be reindexed to match DataFrame index.
+  df_annot = df_annot[(.95 > df_frq.FRQ) & (df_frq.FRQ > 0.05)]
